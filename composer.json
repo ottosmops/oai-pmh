@@ -1,0 +1,47 @@
+{
+    "name": "ottosmops/oai-pmh",
+    "description": "Laravel-native OAI-PMH 2.0 server: verb dispatching, resumption tokens, Blade views, pluggable repository contract.",
+    "keywords": ["laravel", "oai-pmh", "oai", "archives", "metadata-harvesting", "dublin-core", "ead"],
+    "license": "MIT",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/view": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/contracts": "^10.0 || ^11.0 || ^12.0",
+        "nesbot/carbon": "^2.0 || ^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.0 || ^11.0",
+        "larastan/larastan": "^2.0 || ^3.0",
+        "laravel/pint": "^1.0",
+        "mockery/mockery": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ottosmops\\OaiPmh\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ottosmops\\OaiPmh\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ottosmops\\OaiPmh\\OaiPmhServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
