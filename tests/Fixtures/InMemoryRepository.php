@@ -33,11 +33,23 @@ class InMemoryRepository implements OaiRepositoryContract
                 identifier: new Identifier($namespace, "record-{$i}"),
                 datestamp: Carbon::parse('2026-04-01T00:00:00Z')->addDays($i),
                 sets: $i <= 5 ? ['fonds'] : ['series'],
-                metadataXml: "<dc:title>Record {$i}</dc:title>",
+                metadataXml: self::oaiDcFragment("Record {$i}"),
             );
         }
 
         return new self($records);
+    }
+
+    private static function oaiDcFragment(string $title): string
+    {
+        return <<<XML
+<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+           xmlns:dc="http://purl.org/dc/elements/1.1/"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+    <dc:title>{$title}</dc:title>
+</oai_dc:dc>
+XML;
     }
 
     public function get(
