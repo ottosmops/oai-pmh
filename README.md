@@ -11,7 +11,13 @@ date-granularity rules, and resumption-token pagination with
 `completeListSize` + `cursor` attributes. XSD-conformance test suite
 validates every response against the upstream schema.
 
-Extracted from the Anton archive-management system (https://anton.ch).
+Originally developed in collaboration with the
+[Gosteli Archive](https://www.gosteli-archiv.ch) – History of women's
+movements in Switzerland (University Library Bern; archive database at
+[gosteli.anton.ch](https://gosteli.anton.ch)), within the
+[Anton archive management system](https://anton.ch), and later
+extracted so that other archives can reuse the underlying protocol
+framework.
 
 ## Requirements
 
