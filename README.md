@@ -11,8 +11,7 @@ date-granularity rules, and resumption-token pagination with
 `completeListSize` + `cursor` attributes. XSD-conformance test suite
 validates every response against the upstream schema.
 
-Extracted from the Anton archive-management system where it powers OAI
-harvesting across ~40 customer deployments.
+Extracted from the Anton archive-management system (https://anton.ch).
 
 ## Requirements
 
