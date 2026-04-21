@@ -1,5 +1,12 @@
 # ottosmops/oai-pmh
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/ottosmops/oai-pmh.svg)](https://packagist.org/packages/ottosmops/oai-pmh)
+[![Tests](https://img.shields.io/github/actions/workflow/status/ottosmops/oai-pmh/tests.yml?branch=main&label=tests)](https://github.com/ottosmops/oai-pmh/actions/workflows/tests.yml)
+[![Coverage](https://img.shields.io/codecov/c/github/ottosmops/oai-pmh?label=coverage)](https://codecov.io/gh/ottosmops/oai-pmh)
+[![Total Downloads](https://img.shields.io/packagist/dt/ottosmops/oai-pmh.svg)](https://packagist.org/packages/ottosmops/oai-pmh)
+[![License](https://img.shields.io/packagist/l/ottosmops/oai-pmh.svg)](LICENSE.md)
+[![PHP Version Require](https://img.shields.io/packagist/dependency-v/ottosmops/oai-pmh/php)](https://packagist.org/packages/ottosmops/oai-pmh)
+
 A Laravel-native OAI-PMH 2.0 server. Ships the protocol framework — verb
 dispatching, resumption tokens, Blade views, XML envelope — and leaves
 the domain-specific mapping to your repository implementations.
