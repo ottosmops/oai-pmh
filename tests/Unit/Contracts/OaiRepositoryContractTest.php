@@ -2,6 +2,7 @@
 
 namespace Ottosmops\OaiPmh\Tests\Unit\Contracts;
 
+use Carbon\Carbon;
 use Ottosmops\OaiPmh\Contracts\OaiRepositoryContract;
 use Ottosmops\OaiPmh\Tests\Fixtures\InMemoryRepository;
 use Ottosmops\OaiPmh\Tests\TestCase;
@@ -69,8 +70,8 @@ class OaiRepositoryContractTest extends TestCase
     {
         $repo = InMemoryRepository::withSampleData(10);
 
-        $from = \Carbon\Carbon::parse('2026-04-05T00:00:00Z');
-        $until = \Carbon\Carbon::parse('2026-04-07T23:59:59Z');
+        $from = Carbon::parse('2026-04-05T00:00:00Z');
+        $until = Carbon::parse('2026-04-07T23:59:59Z');
 
         $result = $repo->get(0, 100, from: $from, until: $until);
 

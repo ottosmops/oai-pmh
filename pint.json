@@ -3,6 +3,7 @@
     "rules": {
         "declare_strict_types": false,
         "no_unused_imports": true,
+        "php_unit_method_casing": false,
         "ordered_imports": {
             "sort_algorithm": "alpha"
         }

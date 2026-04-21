@@ -5,6 +5,4 @@ parameters:
     level: 5
     paths:
         - src
-    excludePaths:
-        - src/Http/Controllers/OaiController.php:legacyInclude
     treatPhpDocTypesAsCertain: false
